@@ -1,0 +1,28 @@
+{
+  "name": "voidpost",
+  "type": "module",
+  "version": "0.2.0",
+  "license": "MIT",
+  "repository": "github:rain-projects/VoidPost",
+  "private": true,
+  "dependencies": {
+    "vue": "3.5.48",
+    "lucide-vue-next": "0.468.0",
+    "@codemirror/state": "^6",
+    "@codemirror/view": "^6",
+    "@codemirror/language": "^6",
+    "@codemirror/commands": "^6",
+    "@codemirror/search": "^6",
+    "@codemirror/lang-json": "^6",
+    "@lezer/highlight": "^1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "build": "node bundle.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/requests.test.mjs"
+  }
+}

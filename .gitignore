@@ -1,0 +1,28 @@
+# Installed dependencies and compiler output
+/node_modules/
+/target/
+/gen/schemas/
+/ui/app.js
+/ui/app.css
+/ui/*.map
+
+# Local runs, SQLite and credentials
+/isolated-profile/
+/self-test-result.json
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Developer environment
+/.idea/
+/.vscode/
+Thumbs.db
+.DS_Store
